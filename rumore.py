@@ -28,7 +28,7 @@ LAYER_AGGLOMERATI = 76
 LAYER_SORGENTI = {"industria": 14, "strade": 31, "ferrovie": 48, "aeroporti": 65}
 CURVE_2022 = "https://sdi.eea.europa.eu/data/853e72e4-4642-47d1-8556-2cc231bd43e0"
 PUNTI_URL = os.environ.get(
-    "PUNTI_URL", "https://raw.githubusercontent.com/addisfederico-web/meteo-portale/main/dati/punti_comuni.csv")
+    "PUNTI_URL", "https://raw.githubusercontent.com/freidrichs-web/meteo-portale/main/dati/punti_comuni.csv")
 CARTELLA = os.path.join("dati", "rumore")
 
 FASCE_LDEN = [("NLD5559", "lden_55_59"), ("NLD6064", "lden_60_64"), ("NLD6569", "lden_65_69"),

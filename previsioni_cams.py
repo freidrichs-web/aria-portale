@@ -34,7 +34,7 @@ ADS_URL = "https://ads.atmosphere.copernicus.eu/api"
 DATASET = "cams-europe-air-quality-forecasts"
 PUNTI_URL = os.environ.get(
     "PUNTI_URL",
-    "https://raw.githubusercontent.com/addisfederico-web/meteo-portale/main/dati/punti_comuni.csv",
+    "https://raw.githubusercontent.com/freidrichs-web/meteo-portale/main/dati/punti_comuni.csv",
 )
 AREA = [47.2, 6.5, 35.4, 18.6]
 ROMA = ZoneInfo("Europe/Rome")

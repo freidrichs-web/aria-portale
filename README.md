@@ -37,7 +37,7 @@ Ogni giorno, previsioni orarie per 4 giorni per ogni comune dal servizio europeo
 
 Unità: inquinanti in µg/m³, pollini in granuli/m³. I pollini sono calcolati solo nella loro stagione: fuori stagione i valori sono zero o assenti.
 
-Indirizzo diretto: `https://raw.githubusercontent.com/addisfederico-web/aria-portale/previsioni/previsioni_aria_giornaliere.csv` (il repository deve essere pubblico perché l'indirizzo funzioni senza token).
+Indirizzo diretto: `https://raw.githubusercontent.com/freidrichs-web/aria-portale/previsioni/previsioni_aria_giornaliere.csv` (il repository deve essere pubblico perché l'indirizzo funzioni senza token).
 
 Il workflow `previsioni_aria.yml` gira ogni giorno alle 09:20 e alle 12:20 UTC e richiede il secret `ADS_API_KEY`: il Personal Access Token del profilo su ads.atmosphere.copernicus.eu, con la licenza CAMS accettata.
 
