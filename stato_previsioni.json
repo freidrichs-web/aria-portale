@@ -1,0 +1,15 @@
+{
+  "corsa": "2026-12-26",
+  "fonte": "Copernicus Atmosphere Monitoring Service (CAMS), European air quality forecasts, ensemble",
+  "elaborato_il": "2026-12-26T13:04:39+00:00",
+  "comuni": 7896,
+  "prima_ora": "2026-12-26T01:00+01:00",
+  "ultima_ora": "2026-12-30T01:00+01:00",
+  "giorni": {
+    "2026-12-26": 7896,
+    "2026-12-27": 7896,
+    "2026-12-28": 7896,
+    "2026-12-29": 7896
+  },
+  "avvisi": []
+}
