@@ -1,0 +1,15 @@
+{
+  "corsa": "2027-01-02",
+  "fonte": "Copernicus Atmosphere Monitoring Service (CAMS), European air quality forecasts, ensemble",
+  "elaborato_il": "2027-01-02T16:22:48+00:00",
+  "comuni": 7896,
+  "prima_ora": "2027-01-02T01:00+01:00",
+  "ultima_ora": "2027-01-06T01:00+01:00",
+  "giorni": {
+    "2027-01-02": 7896,
+    "2027-01-03": 7896,
+    "2027-01-04": 7896,
+    "2027-01-05": 7896
+  },
+  "avvisi": []
+}
